@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+              android:layout_width="match_parent"
+              android:layout_height="match_parent"
+              android:orientation="vertical"
+              android:padding="20dp">
+
+    <Button
+            android:id="@+id/btnPickAudio"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="ELEGIR CANCIÓN (MP3 / WAV / FLAC)" />
+
+    <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:orientation="horizontal">
+
+        <Button
+                android:id="@+id/btnPause"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="PAUSA / REANUDAR" />
+
+        <Button
+                android:id="@+id/btnStop"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="8dp"
+                android:layout_weight="1"
+                android:text="DETENER" />
+    </LinearLayout>
+
+    <TextView
+            android:id="@+id/txtStatus"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="Estado: Esperando archivo de audio..." />
+
+    <TextView
+            android:id="@+id/txtEpiGain"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:text="Epicenter Intensidad: 0%" />
+    <SeekBar
+            android:id="@+id/seekEpiGain"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:max="150"
+            android:progress="0" />
+
+    <TextView
+            android:id="@+id/txtEpiSweep"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:text="Epicenter Sweep (Centro): 65 Hz" />
+    <SeekBar
+            android:id="@+id/seekEpiSweep"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:max="60"
+            android:progress="25" />
+
+    <TextView
+            android:id="@+id/txtHpf"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:text="Filtro Pasa Altas (Corte HPF): 35 Hz" />
+    <SeekBar
+            android:id="@+id/seekHpf"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:max="130"
+            android:progress="15" />
+
+    <TextView
+            android:id="@+id/txtPreamp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:text="Mejora DSP (Ganancia): 1.00x" />
+    <SeekBar
+            android:id="@+id/seekPreamp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:max="150"
+            android:progress="50" />
+
+</LinearLayout>
